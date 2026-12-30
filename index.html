@@ -4,243 +4,258 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f8f4eb">
-<title>فضا پلاس | طراحی هوشمند دکوراسیون</title>
+<meta name="theme-color" content="#f8eee5">
+<title>فضا پلاس | با ملورا، خونه‌ات رو زندگی کن</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
 :root{
- --cream:#f8f4eb;--white:#fffdf8;--olive:#697653;
- --green:#354b38;--rose:#bd8580;--wine:#713e49;
- --gold:#bd9b61;--ink:#33382e;--muted:#77776c;
+--cream:#f8eee5;--paper:#fffaf4;--olive:#48543a;
+--rose:#ad5368;--wine:#792b43;--gold:#c5a36b;
+--ink:#38342e;--muted:#81766e;--line:#ead9ca;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--ink);
- font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9}
-a{color:inherit;text-decoration:none}
-button{font-family:inherit;cursor:pointer}
-header{padding:15px 6%;display:flex;align-items:center;
- justify-content:space-between;background:#fffdf8eF;
- position:sticky;top:0;z-index:5;border-bottom:1px solid #e8e0d3}
-.logo{font-size:23px;font-weight:800;color:var(--green)}
-.logo span{color:var(--rose)}
-nav{display:flex;gap:22px;font-size:13px;color:#68695d}
-nav a:hover{color:var(--rose)}
-.btn{border:0;border-radius:30px;padding:12px 23px;
- background:var(--green);color:white;font-weight:600}
-.btn:hover{background:var(--olive)}
-.hero{padding:65px 7% 55px;display:grid;grid-template-columns:1.1fr .9fr;
- gap:35px;align-items:center}
-.eyebrow{color:var(--rose);font-weight:700}
-h1{font-size:clamp(34px,5vw,57px);line-height:1.5;
- color:var(--green);margin:12px 0}
-.hero p{color:var(--muted);max-width:520px}
-.hero-art{background:#e8e6d9;border-radius:48% 48% 25px 25px;
- min-height:340px;display:flex;align-items:center;justify-content:center;
- position:relative;overflow:hidden}
-.hero-art img{width:100%;height:100%;object-fit:cover;
- position:absolute;inset:0}
-.hero-art .plant{font-size:110px;z-index:1;opacity:.8}
-.hero-note{position:absolute;bottom:18px;background:#fffdf0dd;
- padding:10px 20px;border-radius:30px;z-index:2}
-.section{padding:55px 7%}
-.section-title{text-align:center;color:var(--green);font-size:29px}
-.sub{text-align:center;color:var(--muted);margin-top:-10px}
-.studio{background:var(--white);border-radius:28px;padding:28px;
- box-shadow:0 12px 45px #4c503012;max-width:900px;margin:25px auto}
-.upload{border:2px dashed #c9c7ae;border-radius:20px;padding:35px 15px;
- text-align:center;background:#faf9f2}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+.top{position:sticky;top:0;z-index:10;background:#fffaf0ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:20px;font-weight:800;color:var(--olive)}
+.logo small{display:block;font-size:11px;color:var(--rose)}
+.links{display:flex;gap:22px;font-size:13px}
+.links a:hover{color:var(--rose)}
+.pill{border:0;border-radius:30px;background:var(--wine);color:white;padding:12px 22px;font-weight:700;box-shadow:0 5px 15px #792b4325}
+.hero{max-width:1200px;margin:22px auto;padding:0 5%}
+.hero-box{min-height:440px;border-radius:32px;overflow:hidden;position:relative;background:linear-gradient(90deg,#32251c20,#2f24165c),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center}
+.hero-content{color:white;max-width:570px;padding:55px}
+.hero h1{font-size:clamp(32px,5vw,55px);line-height:1.55;margin:0 0 12px}
+.hero p{font-size:17px;line-height:2}
+.hero .pill{background:var(--rose);margin-top:15px}
+.mascot{position:absolute;bottom:15px;left:25px;background:#fff8efed;color:var(--wine);padding:12px 18px;border-radius:22px;font-size:13px;box-shadow:0 5px 25px #0002}
+.mascot b{display:block;font-size:17px}
+.features{max-width:1100px;margin:22px auto;padding:0 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.feature{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:18px 10px;text-align:center;font-size:13px}
+.feature span{display:block;font-size:25px;margin-bottom:5px}
+.section{max-width:1100px;margin:65px auto;padding:0 5%}
+.heading{text-align:center;margin-bottom:28px}
+.heading h2{font-size:29px;color:var(--olive);margin:0 0 8px}
+.heading p{color:var(--muted);font-size:14px}
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 10px 35px #60432a0b}
+.panel h3{margin:0 0 18px;color:var(--wine)}
+.upload{border:2px dashed #d9b8a7;border-radius:20px;padding:20px;text-align:center;background:#fbf2e9;display:block;cursor:pointer}
+.upload .symbol{font-size:38px}
+.upload p{margin:6px;color:var(--muted);font-size:13px}
 .upload input{display:none}
-.upload label{display:inline-block;background:var(--green);color:white;
- padding:10px 22px;border-radius:25px;cursor:pointer}
-.preview{display:none;width:100%;max-height:350px;object-fit:contain;
- border-radius:15px;margin-top:18px}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
-.field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
-select{width:100%;padding:13px;border:1px solid #ddd8c9;
- border-radius:12px;background:white;font:inherit;color:var(--ink)}
-.check{display:flex;align-items:center;gap:10px;margin:18px 0}
-.generate{width:100%;margin-top:12px;font-size:16px}
-.notice{font-size:12px;color:var(--muted);text-align:center}
-.results{display:none;margin-top:25px}
-.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.result{background:#f0eee4;padding:22px 10px;text-align:center;
- border-radius:16px;color:var(--green)}
-.result b{display:block;font-size:22px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tile{border-radius:20px;overflow:hidden;background:white;
- box-shadow:0 5px 20px #0000000b}
-.tile img{width:100%;height:190px;object-fit:cover;display:block}
-.tile div{padding:12px 16px;font-weight:600}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.feature{background:#fffdf8;padding:22px;border-radius:20px;text-align:center}
-.feature .emoji{font-size:30px}
-footer{background:var(--green);color:#fff;padding:35px 7%;text-align:center}
-footer a{color:#f3d9bd}
+#preview{width:100%;max-height:260px;object-fit:contain;border-radius:15px;margin-top:12px;display:none}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:18px}
+.field label{display:block;font-size:13px;margin-bottom:7px;font-weight:600}
+.field select{width:100%;border:1px solid var(--line);background:white;border-radius:12px;padding:12px;color:var(--ink)}
+.full{grid-column:1/-1}
+.keep{display:flex;gap:9px;align-items:center;font-size:13px;margin-top:17px}
+.submit{width:100%;margin-top:20px;padding:15px}
+.notice{font-size:11px;color:var(--muted);line-height:2;margin-top:12px}
+.visual{border-radius:24px;overflow:hidden;position:relative}
+.visual img{width:100%;height:100%;min-height:350px;object-fit:cover;display:block}
+.visual-caption{position:absolute;bottom:0;right:0;left:0;padding:24px;color:white;background:linear-gradient(transparent,#201710d9)}
+.visual-caption h3{margin:0 0 5px}
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sample{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.sample img{width:100%;height:190px;object-fit:cover;display:block}
+.sample div{padding:15px}
+.sample h3{font-size:16px;margin:0 0 7px;color:var(--wine)}
+.sample p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:20px}
+.about{background:#e8dfd0;border-radius:28px;padding:35px;text-align:center;line-height:2}
+.about h2{color:var(--olive)}
+.footer{background:#303a2b;color:#f8eee5;margin-top:65px;padding:35px 5%;text-align:center}
+.footer p{font-size:12px;color:#d9d2c4}
+.footer a{color:#f3c9b9}
+.toast{display:none;background:#fff2df;border:1px solid var(--gold);padding:15px;border-radius:14px;margin-top:15px;font-size:13px;line-height:2}
 @media(max-width:700px){
- nav{display:none}.hero{grid-template-columns:1fr;padding-top:38px}
- .hero-art{min-height:230px}.fields{grid-template-columns:1fr}
- .gallery,.features{grid-template-columns:1fr 1fr}
- .section{padding:38px 5%}
+.links{display:none}
+.hero-box{min-height:410px;background-position:55% center}
+.hero-content{padding:25px;width:100%}
+.hero h1{font-size:34px}
+.hero p{font-size:14px}
+.mascot{left:10px;bottom:10px}
+.features{grid-template-columns:repeat(2,1fr)}
+.studio{grid-template-columns:1fr}
+.samples{grid-template-columns:1fr}
+.sample img{height:210px}
+.gallery{grid-template-columns:1fr 1fr}
+.gallery img{height:150px}
+.fields{grid-template-columns:1fr}
+.full{grid-column:auto}
 }
-@media(max-width:420px){.gallery,.features{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header>
- <a class="logo" href="#">FAZA <span>PLUS</span> | فضا پلاس</a>
- <nav>
-  <a href="#studio">طراحی هوشمند</a>
-  <a href="#ideas">ایده‌ها</a>
-  <a href="#about">درباره ما</a>
- </nav>
- <a class="btn" href="#studio">شروع طراحی</a>
+
+<header class="top">
+<nav class="nav">
+<a class="logo" href="#">FAZA PLUS <small>فضا پلاس | خانه‌ای به سبک تو</small></a>
+<div class="links">
+<a href="#home">خانه</a>
+<a href="#studio">طراحی هوشمند</a>
+<a href="#ideas">ایده‌ها</a>
+<a href="#about">درباره ما</a>
+</div>
+<a class="pill" href="#studio">شروع طراحی</a>
+</nav>
 </header>
 
+<main id="home">
 <section class="hero">
- <div>
-  <div class="eyebrow">خانه‌ای به سبک زندگی تو</div>
-  <h1>با ملورا، خونه‌ات رو زندگی کن!</h1>
-  <p>فضای دلخواهت را تصور کن؛ فضا پلاس به تو کمک می‌کند
-  برای خانه‌ات ایده‌های تازه، زیبا و کاربردی پیدا کنی.</p>
-  <a class="btn" href="#studio">طراحی خانه من ←</a>
- </div>
- <div class="hero-art">
-  <div class="plant">🪴</div>
-  <div class="hero-note">ملورا، همراه خلاق تو 🌿</div>
- </div>
+<div class="hero-box">
+<div class="hero-content">
+<h1>با ملورا،<br>خونه‌ات رو متحول کن!</h1>
+<p>فضای دوست‌داشتنی خودت رو تصور کن؛ ما کمک می‌کنیم زیباترش کنی.</p>
+<a class="pill" href="#studio">✦ شروع طراحی هوشمند</a>
+</div>
+<div class="mascot"><b>🌷 سلام، من ملورا هستم!</b> بیا خونه‌ات رو قشنگ‌تر کنیم.</div>
+</div>
+</section>
+
+<section class="features">
+<div class="feature"><span>✨</span>طراحی هوشمند</div>
+<div class="feature"><span>🌿</span>ایده‌های خاص</div>
+<div class="feature"><span>🛋️</span>پیشنهاد وسایل</div>
+<div class="feature"><span>♡</span>متناسب با بودجه تو</div>
 </section>
 
 <section class="section" id="studio">
- <h2 class="section-title">استودیوی طراحی هوشمند</h2>
- <p class="sub">از فضای فعلی خانه‌ات شروع کن</p>
- <div class="studio">
-  <div class="upload">
-   <div style="font-size:42px">🏡</div>
-   <h3>عکس فضای خودت را انتخاب کن</h3>
-   <p>یک عکس واضح از اتاق یا خانه بارگذاری کن.</p>
-   <label for="photo">انتخاب عکس</label>
-   <input id="photo" type="file" accept="image/*">
-   <img id="preview" class="preview" alt="پیش‌نمایش عکس انتخاب‌شده">
-  </div>
-  <div class="fields">
-   <div class="field">
-    <label>نوع فضا</label>
-    <select id="space">
-     <option>پذیرایی و نشیمن</option>
-     <option>اتاق خواب</option>
-     <option>آشپزخانه</option>
-     <option>اتاق کار</option>
-     <option>اتاق کودک</option>
-    </select>
-   </div>
-   <div class="field">
-    <label>سبک دکوراسیون</label>
-    <select id="style">
-     <option>مدرن و مینیمال</option>
-     <option>نئوکلاسیک</option>
-     <option>سبک ایرانی مدرن</option>
-     <option>بوهو و طبیعی</option>
-     <option>لوکس و معاصر</option>
-     <option>اسکاندیناوی</option>
-    </select>
-   </div>
-   <div class="field">
-    <label>بودجه تقریبی</label>
-    <select id="budget">
-     <option>اقتصادی</option>
-     <option>متوسط</option>
-     <option>بالا</option>
-     <option>فعلاً فقط ایده می‌خواهم</option>
-    </select>
-   </div>
-   <div class="field">
-    <label>رنگ مورد علاقه</label>
-    <select id="color">
-     <option>رنگ‌های طبیعی و گرم</option>
-     <option>سبز زیتونی و کرم</option>
-     <option>سفید و طوسی</option>
-     <option>رنگ‌های روشن</option>
-     <option>رنگ‌های تیره و لوکس</option>
-    </select>
-   </div>
-  </div>
-  <label class="check">
-   <input type="checkbox" id="keep" checked>
-   وسایل فعلی خانه‌ام تا حد امکان حفظ شوند
-  </label>
-  <button class="btn generate" onclick="startDesign()">آماده‌سازی درخواست طراحی ✨</button>
-  <p class="notice">در نسخه فعلی، درخواست شما آماده می‌شود؛ تولید تصویر هوش مصنوعی پس از اتصال موتور طراحی فعال خواهد شد.</p>
-  <div class="results" id="results">
-   <h3>سه طرح درخواستی تو</h3>
-   <div class="result-grid">
-    <div class="result"><b>طرح ۱</b>چیدمان پیشنهادی</div>
-    <div class="result"><b>طرح ۲</b>ترکیب رنگ متفاوت</div>
-    <div class="result"><b>طرح ۳</b>ایده خلاقانه</div>
-   </div>
-   <p id="summary"></p>
-  </div>
- </div>
+<div class="heading">
+<h2>استودیوی طراحی ملورا</h2>
+<p>عکس فضای خودت رو انتخاب کن و سلیقه‌ات رو به ما بگو.</p>
+</div>
+<div class="studio">
+<div class="panel">
+<h3>🌸 مشخصات فضای تو</h3>
+<label class="upload">
+<div class="symbol">📷</div>
+<strong>انتخاب عکس خانه</strong>
+<p>برای شروع، تصویر اتاق خودت را بارگذاری کن.</p>
+<input type="file" id="photo" accept="image/*">
+<img id="preview" alt="پیش‌نمایش عکس انتخاب‌شده">
+</label>
+<div class="fields">
+<div class="field">
+<label>نوع فضا</label>
+<select id="room">
+<option>پذیرایی</option><option>اتاق خواب</option><option>آشپزخانه</option><option>اتاق کار</option><option>اتاق کودک</option><option>سایر فضاها</option>
+</select>
+</div>
+<div class="field">
+<label>سبک دلخواه</label>
+<select id="style">
+<option>مدرن لوکس</option><option>نئوکلاسیک</option><option>مینیمال</option><option>بوهو</option><option>ژاپندی</option><option>کلاسیک</option><option>فانتزی و خاص</option><option>انتخاب با ملورا</option>
+</select>
+</div>
+<div class="field">
+<label>بودجه تقریبی</label>
+<select id="budget">
+<option>اقتصادی</option><option>متوسط</option><option>بالا</option><option>لوکس</option>
+</select>
+</div>
+<div class="field">
+<label>رنگ مورد علاقه</label>
+<select id="color">
+<option>سبز زیتونی و کرم</option><option>کرم و طلایی</option><option>صورتی و شیری</option><option>طوسی و سفید</option><option>رنگ‌های گرم</option><option>انتخاب با ملورا</option>
+</select>
+</div>
+<div class="field full">
+<label>چه وسایلی حفظ شوند؟</label>
+<select id="furniture">
+<option>وسایل مهم حفظ شوند</option><option>فقط مبلمان حفظ شود</option><option>فقط وسایل منتخب من حفظ شوند</option><option>همه وسایل قابل جایگزینی باشند</option>
+</select>
+</div>
+</div>
+<label class="keep"><input type="checkbox" id="three" checked> سه سبک طراحی متفاوت برای فضای من در نظر گرفته شود.</label>
+<button class="pill submit" id="send">✦ آماده‌سازی درخواست طراحی</button>
+<div class="toast" id="message"></div>
+<p class="notice">ملورا عکس و انتخاب‌های شما را برای آماده‌سازی درخواست استفاده می‌کند. تولید تصاویر واقعی پس از اتصال موتور هوش مصنوعی فعال خواهد شد.</p>
+</div>
+
+<div class="visual">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="دکوراسیون داخلی لوکس">
+<div class="visual-caption">
+<h3>خانه‌ای که شبیه رؤیای توست</h3>
+<p>هر گوشه، داستانی از سلیقه تو.</p>
+</div>
+</div>
+</div>
 </section>
 
 <section class="section" id="ideas">
- <h2 class="section-title">گوشه‌ای از دنیای ایده‌ها</h2>
- <p class="sub">برای خانه‌ای که داستان تو را روایت می‌کند</p>
- <div class="gallery">
-  <div class="tile">
-   <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="نشیمن مدرن">
-   <div>پذیرایی آرام و مدرن</div>
-  </div>
-  <div class="tile">
-   <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700" alt="دکوراسیون داخلی">
-   <div>جزئیات گرم و طبیعی</div>
-  </div>
-  <div class="tile">
-   <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700" alt="اتاق خواب">
-   <div>اتاق خواب دلنشین</div>
-  </div>
- </div>
+<div class="heading">
+<h2>سه مسیر برای یک خانه رؤیایی</h2>
+<p>نمونه سبک‌های متفاوت دکوراسیون؛ نه نتیجه تولید هوش مصنوعی.</p>
+</div>
+<div class="samples">
+<article class="sample">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=85" alt="دکوراسیون مدرن">
+<div><h3>مدرن و آرام</h3><p>خطوط ساده، رنگ‌های ملایم و فضایی منظم.</p></div>
+</article>
+<article class="sample">
+<img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=85" alt="دکوراسیون گرم">
+<div><h3>گرم و طبیعی</h3><p>چوب، گیاهان و بافت‌های صمیمی.</p></div>
+</article>
+<article class="sample">
+<img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=85" alt="دکوراسیون لوکس">
+<div><h3>لوکس و چشمگیر</h3><p>جزئیات خاص، نورپردازی و متریال شیک.</p></div>
+</article>
+</div>
+</section>
+
+<section class="section">
+<div class="heading"><h2>الهام بگیر، انتخاب کن</h2><p>ایده‌هایی برای ساختن فضای دلخواهت.</p></div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=600&q=85" alt="اتاق نشیمن">
+<img src="https://images.unsplash.com/photo-1617104678098-de229db51175?auto=format&fit=crop&w=600&q=85" alt="دکوراسیون خانه">
+<img src="https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=600&q=85" alt="اتاق خواب">
+</div>
 </section>
 
 <section class="section" id="about">
- <h2 class="section-title">چرا فضا پلاس؟</h2>
- <div class="features">
-  <div class="feature"><div class="emoji">🌱</div><b>ایده‌های کاربردی</b><p>زیبایی در کنار استفاده هوشمندانه از فضا</p></div>
-  <div class="feature"><div class="emoji">✨</div><b>سه مسیر طراحی</b><p>سه پیشنهاد متفاوت برای هر عکس</p></div>
-  <div class="feature"><div class="emoji">🏡</div><b>برای همه خانه‌ها</b><p>از خانه کوچک تا فضای بزرگ</p></div>
- </div>
+<div class="about">
+<h2>🌿 قصه فضا پلاس</h2>
+<p>فضا پلاس برای کسانی ساخته شده که دوست دارند خانه‌شان بازتابی از سلیقه و شخصیت خودشان باشد.</p>
+<strong>با ملورا، خونه‌ات رو زندگی کن!</strong>
+</div>
 </section>
+</main>
 
-<footer>
- <div style="font-size:22px;font-weight:800">FAZA PLUS | فضا پلاس</div>
- <p>با ملورا، خونه‌ات رو زندگی کن!</p>
- <p>سازنده: ملیکا توکلی</p>
- <a href="mailto:melika.twkli@gmail.com">melika.twkli@gmail.com</a>
- <p style="font-size:12px;opacity:.7">© تمامی حقوق متعلق به فضا پلاس است.</p>
+<footer class="footer">
+<h2>FAZA PLUS | فضا پلاس</h2>
+<p>طراحی و توسعه: ملیکا توکلی</p>
+<p><a href="mailto:melika.twkli@gmail.com">melika.twkli@gmail.com</a></p>
+<p>تمام حقوق برای فضا پلاس محفوظ است.</p>
 </footer>
 
 <script>
 const photo=document.getElementById('photo');
-photo.addEventListener('change',function(){
- const file=this.files[0];
- if(!file)return;
- if(!file.type.startsWith('image/')){alert('لطفاً یک عکس انتخاب کن.');return;}
- const img=document.getElementById('preview');
- img.src=URL.createObjectURL(file);
- img.style.display='block';
-});
-function startDesign(){
+const preview=document.getElementById('preview');
+photo.addEventListener('change',()=>{
  const file=photo.files[0];
- if(!file){alert('ابتدا عکس فضای خودت را انتخاب کن.');return;}
- document.getElementById('results').style.display='block';
- document.getElementById('summary').textContent=
- 'فضا: '+document.getElementById('space').value+
- ' | سبک: '+document.getElementById('style').value+
- ' | بودجه: '+document.getElementById('budget').value+
- ' | رنگ: '+document.getElementById('color').value+
- ' | حفظ وسایل: '+(document.getElementById('keep').checked?'بله':'خیر')+
- '. درخواست سه خروجی با کیفیت بالا ثبت و آماده اتصال به موتور هوش مصنوعی است.';
- document.getElementById('results').scrollIntoView({behavior:'smooth'});
-}
+ if(!file)return;
+ if(!file.type.startsWith('image/'))return;
+ preview.src=URL.createObjectURL(file);
+ preview.style.display='block';
+});
+document.getElementById('send').addEventListener('click',()=>{
+ const file=photo.files[0];
+ const message=document.getElementById('message');
+ if(!file){
+  message.style.display='block';
+  message.textContent='🌷 اول عکس فضای موردنظرت را انتخاب کن.';
+  return;
+ }
+ message.style.display='block';
+ message.textContent='🌸 عکس انتخاب شد. درخواست تو آماده است؛ برای تولید سه تصویر واقعی باید موتور هوش مصنوعی به سایت متصل شود. این قابلیت هنوز فعال نیست.';
+});
 </script>
 </body>
 </html>
